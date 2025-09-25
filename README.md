@@ -1,5 +1,5 @@
-# github-pages-vite
-Template for using Vite with GitHub Pages
+# github-pages-threejs-vite
+Template for using ThreeJS with Vite on GitHub Pages
 
 ## GitHub Action
 This template includes a GitHub Action workflow at `.github/workflows/main.yml`. The Action builds the Vite app to `/dest`. It then deploys the contents of `/dest` to production at `https://user.github.io/repository` 
